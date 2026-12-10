@@ -1,1 +1,0 @@
-# gleb-resume.github.io
